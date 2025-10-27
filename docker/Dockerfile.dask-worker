@@ -1,0 +1,6 @@
+FROM python:3.10-slim
+WORKDIR /app
+RUN pip install --no-cache-dir dask[distributed] pandas pyarrow google-cloud-storage google-cloud-bigquery
+COPY etl/ /app/etl
+COPY orchestration/airflow/plugins/ /app/plugins
+CMD ["dask-worker","--nthreads","1","--memory-limit","2GB","--no-dashboard"]

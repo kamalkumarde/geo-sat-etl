@@ -1,0 +1,8 @@
+FROM python:3.10-slim
+WORKDIR /app
+RUN pip install --no-cache-dir dask[distributed] dask-kubernetes pandas dbt-core dbt-bigquery requests pyarrow google-cloud-storage google-cloud-bigquery pyyaml
+COPY etl/ /app/etl
+COPY orchestration/airflow/plugins/ /app/plugins
+COPY driver.py /app/driver.py
+COPY k8s/dask/worker-pod-spec.yaml /app/worker-pod-spec.yaml
+CMD ["python","/app/driver.py"]

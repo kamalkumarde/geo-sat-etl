@@ -1,0 +1,4 @@
+gcs_bucket: 'gs://geo-sat-processed/parquet_output'
+bigquery_table: 'geo-sat-prod-planet.satellite_staging.raw_data'
+dask_worker_spec: '/app/k8s/dask/worker-pod-spec.yaml'
+dbt_target: 'prod'

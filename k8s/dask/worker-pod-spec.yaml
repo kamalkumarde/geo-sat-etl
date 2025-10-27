@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: dask-worker
+spec:
+  containers:
+  - name: dask-worker
+    image: geo-sat-etl-dask-worker:latest
+    resources:
+      limits:
+        memory: '2Gi'
+        cpu: '1'

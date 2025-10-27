@@ -1,0 +1,4 @@
+gcs_bucket: '/tmp/parquet_output'
+bigquery_table: 'local_dataset.raw_data'
+dask_worker_spec: './k8s/dask/worker-pod-spec.yaml'
+dbt_target: 'local'

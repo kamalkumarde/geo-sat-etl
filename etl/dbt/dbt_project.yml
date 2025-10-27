@@ -1,0 +1,12 @@
+name: 'geo_satellite'
+version: '1.0'
+model-paths: ['models']
+target-path: 'target'
+clean-targets: ['target']
+models:
+  geo_satellite:
+    staging:
+      materialized: 'external'
+      location: 'gs://geo-sat-processed/parquet_output/'
+    marts:
+      materialized: 'table'
