@@ -1,0 +1,11 @@
+2025-10-28 00:20:25,046 - geo_sat_etl - INFO - Configuration loaded and logger initialized.
+2025-10-28 00:20:25,046 - geo_sat_etl - INFO - Running Dask job to write to /tmp/parquet_output
+2025-10-28 00:20:25,046 - geo_sat_etl - INFO - Running DBT models for local
+2025-10-28 01:32:22,065 - geo_sat_etl - INFO - Configuration loaded and logger initialized.
+2025-10-28 01:32:29,743 - geo_sat_etl - INFO - Configuration loaded and logger initialized.
+2025-10-28 01:32:49,894 - geo_sat_etl - INFO - Configuration loaded and logger initialized.
+2025-10-28 01:35:35,011 - geo_sat_etl - INFO - Configuration loaded and logger initialized.
+2025-10-28 01:35:59,513 - geo_sat_etl - INFO - Configuration loaded and logger initialized.
+2025-10-28 01:36:29,955 - geo_sat_etl - INFO - Configuration loaded and logger initialized.
+2025-10-28 01:38:31,522 - geo_sat_etl - INFO - Configuration loaded and logger initialized.
+2025-10-28 01:44:04,235 - geo_sat_etl - INFO - Configuration loaded and logger initialized.

@@ -1,10 +1,13 @@
 import logging, os
-LOG_FILE = os.environ.get("PIPELINE_LOG_FILE", "/app/logs/pipeline.log")
-def get_logger(name="geo_sat_etl"):
+# Remove the old global LOG_FILE definition here
+
+# The function now takes log_file_path as an argument
+def get_logger(log_file_path, name="geo_sat_etl"):
     logger = logging.getLogger(name)
     logger.setLevel(logging.INFO)
     if not logger.handlers:
-        fh = logging.FileHandler(LOG_FILE)
+        # Use the passed argument 'log_file_path' instead of the undefined 'LOG_FILE'
+        fh = logging.FileHandler(log_file_path) 
         fh.setLevel(logging.INFO)
         ch = logging.StreamHandler()
         ch.setLevel(logging.INFO)

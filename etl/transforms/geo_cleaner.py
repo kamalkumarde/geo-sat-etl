@@ -1,5 +1,7 @@
 from orchestration.airflow.plugins.logging_utils import get_logger
-logger = get_logger()
+import logging
+#logger = get_logger()
+logger = logging.getLogger(__name__)
 def clean_record(record: dict) -> dict:
     try:
         record['latitude'] = float(record.get('latitude', 0))
